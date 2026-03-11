@@ -1,0 +1,20 @@
+   body {
+      background-color: #f8f9fa;
+    }
+
+    .btn-add-post {
+      background-color: #198754;
+      color: white;
+      font-weight: 500;
+      padding: 15px;
+    }
+
+    .btn-add-post:hover {
+      background-color: #157347;
+      color: white;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
